@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package xray.proxy.masterdns;
+
+option go_package = "github.com/xtls/xray-core/proxy/masterdns";
+
+// Config is the MasterDnsVPN outbound settings. Its wire-level data and ARQ
+// implementation are delegated to the upstream MasterDnsVPN client library.
+message Config {
+  // DNS tunnel domain configured on the authoritative MasterDnsVPN server.
+  string domain = 1;
+  // Raw key text from the client's ENCRYPTION_KEY setting (not hex-decoded).
+  bytes key = 2;
+  // MasterDnsVPN encryption method ID (0..5; 5 is AES-256-GCM).
+  uint32 method = 3;
+  // Resolver endpoints, either IP literals (port 53) or IP:port.
+  repeated string resolvers = 4;
+  // Maximum concurrent active resolvers used by the upstream resolver pool.
+  uint32 max_active_resolvers = 5;
+}
+
+// InboundConfig is the MasterDnsVPN inbound (server side) settings. The
+// inbound runs the upstream MasterDnsVPN server engine (session/ARQ, frame
+// parsing, decryption, TXT response building) and forwards inner flows to
+// their internet destinations. The listen address/port are the standard Xray
+// inbound top-level fields ("listen"/"port"), not part of these settings.
+//
+// There is NO inbound-level key: each client carries its own key
+// (ClientConfig.key). The bridge runs one upstream server instance per
+// client key, so a client can only connect with its own key, and per-user
+// traffic/expiry are managed on the client, never shared.
+message InboundConfig {
+  // DNS tunnel domain served by this inbound (authoritative zone).
+  string domain = 1;
+  // MasterDnsVPN encryption method ID (0..5; 5 is AES-256-GCM).
+  uint32 method = 3;
+  // Per-client keys. The bridge runs one upstream server instance per key
+  // and answers with the first instance that returns a real VPN response,
+  // so each client connects with its own key. An inbound with no client
+  // keys answers nothing (method != 0) until a client is added; with
+  // method 0 it runs one keyless instance.
+  repeated ClientConfig clients = 4;
+}
+
+// ClientConfig is one per-client key for a masterdns inbound.
+message ClientConfig {
+  // Client name/identifier (panel email), for logging only.
+  string name = 1;
+  // Raw key text for this client (not hex-decoded).
+  bytes key = 2;
+}
