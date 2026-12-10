@@ -16,10 +16,10 @@ import (
 	"sync"
 	"sync/atomic"
 
-	baseCodec "masterdnsvpn-go/internal/basecodec"
-	"masterdnsvpn-go/internal/compression"
-	Enums "masterdnsvpn-go/internal/enums"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	baseCodec "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/basecodec"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 var (

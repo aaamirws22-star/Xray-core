@@ -16,8 +16,8 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/client"
-	"masterdnsvpn-go/internal/config"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/client"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
 )
 
 // Settings are the inputs needed to run the upstream client without its

@@ -18,7 +18,7 @@ import (
 	"net"
 	"syscall"
 
-	"masterdnsvpn-go/internal/sockprotect"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/sockprotect"
 )
 
 // protectControl is the net.Dialer / net.ListenConfig Control hook for every

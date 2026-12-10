@@ -17,7 +17,7 @@ import (
 	"github.com/xtls/xray-core/features/stats"
 	"github.com/xtls/xray-core/transport/internet/stat"
 
-	upstream "masterdnsvpn-go"
+	upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 )
 
 func init() {

@@ -7,7 +7,7 @@
 
 package vpnproto
 
-import "masterdnsvpn-go/internal/security"
+import "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/security"
 
 type BuildOptions struct {
 	SessionID       uint8

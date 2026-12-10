@@ -10,8 +10,8 @@ package vpnproto
 import (
 	"errors"
 
-	"masterdnsvpn-go/internal/compression"
-	"masterdnsvpn-go/internal/security"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/security"
 )
 
 var ErrInvalidCompressedPayload = errors.New("invalid compressed vpn payload")

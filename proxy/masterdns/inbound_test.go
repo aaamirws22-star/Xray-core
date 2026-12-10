@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/xtls/xray-core/common/net"
-	upstream "masterdnsvpn-go"
+	upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 )
 
 func testInboundHandler(t *testing.T) *InboundHandler {

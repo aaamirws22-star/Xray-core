@@ -3,10 +3,10 @@ package masterdnsvpn
 import (
 	"fmt"
 
-	"masterdnsvpn-go/internal/dnsparser"
-	"masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/security"
-	"masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/security"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 const (

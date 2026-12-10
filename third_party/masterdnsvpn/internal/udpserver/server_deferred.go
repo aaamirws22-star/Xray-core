@@ -15,9 +15,9 @@ import (
 	"strings"
 	"time"
 
-	Enums "masterdnsvpn-go/internal/enums"
-	SocksProto "masterdnsvpn-go/internal/socksproto"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	SocksProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/socksproto"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 const maxDeferredConnectAttemptTimeout = 15 * time.Second

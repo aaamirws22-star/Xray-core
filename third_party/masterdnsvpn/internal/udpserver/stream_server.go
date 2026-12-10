@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/mlq"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/mlq"
 )
 
 // Stream_server encapsulates an ARQ instance and its transmit queue for a single stream.

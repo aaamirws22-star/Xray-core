@@ -19,12 +19,12 @@ import (
 	"strings"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	"masterdnsvpn-go/internal/config"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/logger"
-	"masterdnsvpn-go/internal/version"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/version"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 // randomBytes generates random bytes using a cryptographically secure PRNG.

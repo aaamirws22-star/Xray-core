@@ -18,8 +18,8 @@ import (
 	"sync"
 	"time"
 
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
 )
 
 // BurstProbeResult holds the measured metrics from a pipelined micro-burst test.

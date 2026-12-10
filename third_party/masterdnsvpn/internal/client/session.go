@@ -18,11 +18,11 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/compression"
-	Enums "masterdnsvpn-go/internal/enums"
-	fragmentStore "masterdnsvpn-go/internal/fragmentstore"
-	"masterdnsvpn-go/internal/mlq"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	fragmentStore "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/fragmentstore"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/mlq"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 var (

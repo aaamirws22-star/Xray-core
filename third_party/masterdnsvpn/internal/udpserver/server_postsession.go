@@ -11,11 +11,11 @@ import (
 	"context"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/logger"
-	SocksProto "masterdnsvpn-go/internal/socksproto"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
+	SocksProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/socksproto"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 type deferredDispatchResult uint8

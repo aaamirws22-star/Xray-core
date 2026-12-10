@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"golang.org/x/net/dns/dnsmessage"
-	upstream "masterdnsvpn-go"
+	upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 )
 
 func TestMethod5SourceCodecAndTXTQuestion(t *testing.T) {

@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/config"
-	"masterdnsvpn-go/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 // RankedPersistenceConfig tunes the background writer behavior.

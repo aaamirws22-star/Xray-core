@@ -15,12 +15,12 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	dnsCache "masterdnsvpn-go/internal/dnscache"
-	dnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/netutil"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	dnsCache "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnscache"
+	dnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/netutil"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 type dnsFragmentKey struct {

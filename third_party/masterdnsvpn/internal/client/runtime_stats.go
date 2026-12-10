@@ -21,7 +21,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"masterdnsvpn-go/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 var (

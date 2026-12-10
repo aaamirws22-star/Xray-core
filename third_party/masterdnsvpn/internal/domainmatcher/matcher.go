@@ -11,8 +11,8 @@ import (
 	"sort"
 	"strings"
 
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
 )
 
 type Action uint8

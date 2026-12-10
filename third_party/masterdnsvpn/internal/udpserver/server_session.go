@@ -13,12 +13,12 @@ import (
 	"fmt"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	"masterdnsvpn-go/internal/compression"
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	domainMatcher "masterdnsvpn-go/internal/domainmatcher"
-	Enums "masterdnsvpn-go/internal/enums"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	domainMatcher "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/domainmatcher"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 func (s *Server) validatePostSessionPacket(questionPacket []byte, requestName string, vpnPacket VpnProto.Packet) postSessionValidation {

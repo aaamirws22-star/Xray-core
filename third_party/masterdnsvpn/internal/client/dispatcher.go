@@ -12,9 +12,9 @@ import (
 	"slices"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	Enums "masterdnsvpn-go/internal/enums"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 // asyncStreamDispatcher cycles through all active streams using a fair

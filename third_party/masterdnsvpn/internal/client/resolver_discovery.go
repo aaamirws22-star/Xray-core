@@ -19,7 +19,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"masterdnsvpn-go/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 // MTUProbeResult holds the outcome and telemetry of an MTU probe.

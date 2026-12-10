@@ -12,9 +12,9 @@ import (
 	"net"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	Enums "masterdnsvpn-go/internal/enums"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 var errLateStreamResult = errors.New("late stream result for closed or terminal local stream")

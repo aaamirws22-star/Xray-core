@@ -18,9 +18,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"masterdnsvpn-go/internal/config"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 const (

@@ -18,8 +18,8 @@ import (
 	"net"
 	"time"
 
-	"masterdnsvpn-go/internal/dnsparser"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 const (

@@ -13,10 +13,10 @@ import (
 	"strings"
 	"time"
 
-	"masterdnsvpn-go/internal/dnscache"
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/inflight"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnscache"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/inflight"
 )
 
 var ErrInvalidDNSUpstream = errors.New("invalid dns upstream")

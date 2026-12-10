@@ -16,11 +16,11 @@ import (
 	"net"
 	"time"
 
-	"masterdnsvpn-go/internal/arq"
-	"masterdnsvpn-go/internal/client/handlers"
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
-	fragmentStore "masterdnsvpn-go/internal/fragmentstore"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/arq"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/client/handlers"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	fragmentStore "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/fragmentstore"
 )
 
 const clientRXDropLogInterval = 2 * time.Second

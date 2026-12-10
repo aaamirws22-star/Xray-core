@@ -14,7 +14,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	Enums "masterdnsvpn-go/internal/enums"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
 )
 
 type PingManager struct {

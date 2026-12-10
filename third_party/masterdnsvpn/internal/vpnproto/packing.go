@@ -8,7 +8,7 @@
 package vpnproto
 
 import (
-	Enums "masterdnsvpn-go/internal/enums"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
 	"strconv"
 	"strings"
 )

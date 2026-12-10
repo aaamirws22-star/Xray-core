@@ -10,8 +10,8 @@ package handlers
 import (
 	"net"
 
-	Enums "masterdnsvpn-go/internal/enums"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 func init() {

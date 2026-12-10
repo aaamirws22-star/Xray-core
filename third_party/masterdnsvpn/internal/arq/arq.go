@@ -19,7 +19,7 @@ import (
 	"syscall"
 	"time"
 
-	Enums "masterdnsvpn-go/internal/enums"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
 )
 
 // StreamState mirrors Python's Stream_State enum

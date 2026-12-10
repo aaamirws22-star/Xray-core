@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	upstream "masterdnsvpn-go"
+	upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 )
 
 // settingsFromInboundConfig validates the inbound settings and converts them

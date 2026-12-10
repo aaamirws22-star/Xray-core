@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	upstream "masterdnsvpn-go"
+	upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 )
 
 const defaultMaxActiveResolvers = 64

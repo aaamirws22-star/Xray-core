@@ -15,8 +15,8 @@ import (
 	"sync"
 	"time"
 
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	"masterdnsvpn-go/internal/logger"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 func (s *Server) configureSocketBuffers(conn *net.UDPConn) {

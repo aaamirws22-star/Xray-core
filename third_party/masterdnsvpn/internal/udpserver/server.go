@@ -17,14 +17,14 @@ import (
 	"sync/atomic"
 	"time"
 
-	"masterdnsvpn-go/internal/config"
-	dnsCache "masterdnsvpn-go/internal/dnscache"
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	domainMatcher "masterdnsvpn-go/internal/domainmatcher"
-	fragmentStore "masterdnsvpn-go/internal/fragmentstore"
-	"masterdnsvpn-go/internal/logger"
-	"masterdnsvpn-go/internal/security"
-	VpnProto "masterdnsvpn-go/internal/vpnproto"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
+	dnsCache "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnscache"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	domainMatcher "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/domainmatcher"
+	fragmentStore "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/fragmentstore"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/security"
+	VpnProto "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/vpnproto"
 )
 
 const (

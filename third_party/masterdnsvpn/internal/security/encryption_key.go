@@ -14,7 +14,7 @@ import (
 	"os"
 	"strings"
 
-	"masterdnsvpn-go/internal/config"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
 )
 
 type EncryptionKeyInfo struct {

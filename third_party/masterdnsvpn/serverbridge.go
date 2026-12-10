@@ -13,10 +13,10 @@ import (
 	"sync"
 	"time"
 
-	"masterdnsvpn-go/internal/config"
-	"masterdnsvpn-go/internal/logger"
-	"masterdnsvpn-go/internal/security"
-	udpserver "masterdnsvpn-go/internal/udpserver"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/security"
+	udpserver "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/udpserver"
 )
 
 // ServerSettings are the inputs needed to run the upstream server without

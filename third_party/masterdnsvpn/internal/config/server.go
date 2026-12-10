@@ -21,7 +21,7 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"masterdnsvpn-go/internal/compression"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
 )
 
 type ServerConfig struct {

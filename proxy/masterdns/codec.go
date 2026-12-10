@@ -1,6 +1,6 @@
 package masterdns
 
-import upstream "masterdnsvpn-go"
+import upstream "github.com/xtls/xray-core/third_party/masterdnsvpn"
 
 // encodeTunnelQuery is a thin adapter over the upstream MasterDnsVPN wire
 // implementation. Method 5 uses SHA-256(raw key) as the AES-256 key, a

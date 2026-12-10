@@ -20,8 +20,8 @@ import (
 
 	"golang.org/x/crypto/chacha20"
 
-	baseCodec "masterdnsvpn-go/internal/basecodec"
-	"masterdnsvpn-go/internal/config"
+	baseCodec "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/basecodec"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/config"
 )
 
 var (

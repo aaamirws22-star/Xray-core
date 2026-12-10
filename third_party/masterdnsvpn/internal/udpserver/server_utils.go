@@ -11,10 +11,10 @@ import (
 	"encoding/binary"
 	"fmt"
 
-	"masterdnsvpn-go/internal/compression"
-	DnsParser "masterdnsvpn-go/internal/dnsparser"
-	Enums "masterdnsvpn-go/internal/enums"
-	"masterdnsvpn-go/internal/logger"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/compression"
+	DnsParser "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/dnsparser"
+	Enums "github.com/xtls/xray-core/third_party/masterdnsvpn/internal/enums"
+	"github.com/xtls/xray-core/third_party/masterdnsvpn/internal/logger"
 )
 
 func (s *Server) debugLoggingEnabled() bool {
